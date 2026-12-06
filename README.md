@@ -1,8 +1,8 @@
 # Saturday 5 December 2026 — The World in One Day
 
-[![make.fun bounty](https://make.fun/badge/news-image-20261205)](https://make.fun/c/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
-[![make.fun rank](https://make.fun/badge/news-image-20261205/rank/nothingwin)](https://make.fun/leaderboard/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
-[![make.fun reward](https://make.fun/badge/news-image-20261205/reward)](https://make.fun/c/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/nothingwin/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/nothingwin/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 One 1024×1024 front page that sums up Saturday 5 December 2026: thirteen
 illustrated main stories and seventeen more inside, thirty stories in
